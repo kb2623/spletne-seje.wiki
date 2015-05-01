@@ -8,6 +8,7 @@ Formati log datotek:
 
 Podatkovne strukture
 * [Radix Tree](https://github.com/kb2623/spletne-seje/wiki/Radix-Tree)
+* [Tutorial SQLJet API](https://github.com/kb2623/spletne-seje/wiki/Tutorial-SQLJet-API)
 
 Načrtovalski vzorci
 * [Interpreter](https://github.com/kb2623/spletne-seje/wiki/Interpreter)
