@@ -10,7 +10,7 @@ This format is exactly the same as the Common Log Format, with the addition of t
 
 The additional fields are:
 
-* `"http://www.example.com/start.html" (\"%{Referer}i\")`
+* `"http://www.example.com/start.html" -> (\"%{Referer}i\")`
     * The "Referer" (sic) HTTP request header. This gives the site that the client reports having been referred from. (This should be the page that links to or includes /apache_pb.gif).
-* `"Mozilla/4.08 [en] (Win98; I ;Nav)" (\"%{User-agent}i\")`
+* `"Mozilla/4.08 [en] (Win98; I ;Nav)" -> (\"%{User-agent}i\")`
     * The User-Agent HTTP request header. This is the identifying information that the client browser reports about itself.
