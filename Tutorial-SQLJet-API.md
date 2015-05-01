@@ -285,3 +285,29 @@ try {
 ```
 
 Code above is ran, of course, as a `WRITE` transaction and similar to `table.insert(...)`, delete and update methods does all necessary updates to indices.
+
+## Drop table and indices
+To drop (delete) table and indices use `SqlJetDb.dropTable(String tableName)` and `SqlJetDb.dropIndex(String indexName)` methods.
+
+This is pretty clear and more interesting is how to figure out what tables and indices are contained in particular database. SQLJet provides an API to read database schema and fetching names of all tables and indices is easy:
+```
+db.beginTransaction(SqlJetTransactionMode.WRITE);
+try {      
+    Set<String> indices = db.getSchema().getIndexNames();
+    Set<String> tables = db.getSchema().getTableNames();
+    for (String tableName : tables) {
+        ISqlJetTableDef tableDef = db.getSchema().getTable(tableName);
+        Set<ISqlJetIndexDef> tableIndices = db.getSchema().getIndexes(tableName);
+        for (ISqlJetIndexDef indexDef : tableIndices) {
+            if (!indexDef.isImplicit()) {
+                db.dropIndex(indexDef.getName());
+            }
+        }
+        db.dropTable(tableName);
+    }
+} finally {
+    db.commit();
+}
+```
+
+Above code gets names of all tables stored in the database and list of indices for each table, then drops those indices and tables. It is not necessary to drop first indices and then table - dropping table deletes indices automatically. `ISqlJetTableDef` and `ISqlJetIndexDef` objects provides detailed information of table and index including all names, fields and their types.
