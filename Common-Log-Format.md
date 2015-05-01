@@ -1,6 +1,6 @@
 The Common Log Format, also known as the NCSA Common log format, is a standardized text file format used by web servers when generating server log files. Because the format is standardized, the files may be analyzed by a variety of web analysis programs. Each line in a file stored in the Common Log Format has the following syntax: host ident authuser date request status bytes.
 
-# Example
+### Example
 
 `127.0.0.1 user-identifier frank [10/Oct/2000:13:55:36 -0700] "GET /apache_pb.gif HTTP/1.0" 200 2326`
 
