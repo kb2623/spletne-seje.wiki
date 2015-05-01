@@ -114,7 +114,7 @@ Log file parsers should be tolerant of errors. If an entry contains corrupt data
 `<digit> = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"`
 
 | **Type** | **Format** | **Definition** |
-|---|---|---|
+|---|:-----:|---|
 | Integer | `<integer> = 1*<digit>` | Integers are represented as a sequence of digits. |
 | Fixed Format Float | `<fixed> = 1*<digit> [.*<digit>]` |  |
 | URI |  | A URI as specified by [RFC1738](http://www.ietf.org/rfc/rfc1738.txt), relative URIs are specified by [RFC1808](http://tools.ietf.org/html/rfc1808). URIs cannot by definition include whitespace or ASCII control characters. Consequently no ambiguity arises from their use. |
