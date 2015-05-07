@@ -5,6 +5,9 @@ Formati log datotek:
 * [Extended Log Format](https://github.com/kb2623/spletne-seje/wiki/Extended-Log-Format)
 * [IIS Log File Formats](https://github.com/kb2623/spletne-seje/wiki/IIS-Log-File-Formats)
 
+Piškotki:
+* [Cookie string syntax](https://github.com/kb2623/spletne-seje/wiki/Cookie-string-syntax)
+
 Podatkovne strukture
 * [Radix Tree](https://github.com/kb2623/spletne-seje/wiki/Radix-Tree)
 * [SQLJet API](https://github.com/kb2623/spletne-seje/wiki/Tutorial-SQLJet-API)
