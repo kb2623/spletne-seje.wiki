@@ -20,3 +20,4 @@ Načrtovalski vzorci
 
 Dodatno
 * [Dodatne povezave](https://github.com/kb2623/spletne-seje/wiki/Dodatne-povezave)
+* [Končnice spletnih strani](https://github.com/kb2623/spletne-seje/wiki/Webpage-extensions)
