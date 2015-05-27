@@ -20,3 +20,11 @@
  * R — (**.r**) — Real Native Application File (short alternative)
  * RNX — (**.rnx**) — Real Native Application File (using experimental version 6 of RNA/Karbon Language)
  * [SSI](http://en.wikipedia.org/wiki/Server_Side_Includes) — (**.shtml, .stm**) — HTML with Server Side Includes (Apache)
+* Markup languages other web standards-based file formats
+ * [Atom](http://en.wikipedia.org/wiki/Atom_(standard)) — (**.atom, .xml**) — Another syndication file format
+ * [EML](http://en.wikipedia.org/wiki/Email#Filename_extensions) — (**.eml**) — File format used by several desktop email clients
+ * [JSON-LD](http://en.wikipedia.org/wiki/JSON-LD) — (**.jsonld**) — A JSON-based Serialization for Linked Data
+ * [Metalink](http://en.wikipedia.org/wiki/Metalink) — (**.metalink, .met**) — A file format for listing metadata about downloads, such as mirrors, checksums, and other information.
+ * [RSS](http://en.wikipedia.org/wiki/RSS) — (**.rss, .xml**) — Syndication file format
+ * [Markdown](http://en.wikipedia.org/wiki/Markdown) — (**.markdown, .md**) — A light-weight, plain-text, easy to read and write markup language.
+ * Shuttle — (**.se**) — lightweight markup language
