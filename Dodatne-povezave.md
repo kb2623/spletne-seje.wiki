@@ -5,3 +5,4 @@
 * [Good log parser](http://sujitpal.blogspot.com/2009/06/some-access-log-parsers.html)
 * [log file formats](http://publib.boulder.ibm.com/tividd/td/ITWSA/ITWSA_info45/en_US/HTML/guide/c-logs.html)
 * [Iterators in Java](http://www.javaworld.com/article/2461744/java-language/java-language-iterating-over-collections-in-java-8.html)
+* [Java design patterns](http://www.javaworld.com/blog/java-design-patterns) 
