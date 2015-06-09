@@ -7,3 +7,4 @@
 * [Iterators in Java](http://www.javaworld.com/article/2461744/java-language/java-language-iterating-over-collections-in-java-8.html)
 * [Java design patterns](http://www.javaworld.com/blog/java-design-patterns)
 * [Design patterns, the big picture, Part 2: Gang-of-four classics revisited](http://www.javaworld.com/article/2078675/core-java/design-patterns--the-big-picture--part-2--gang-of-four-classics-revisited.html)
+* [Iteration Inside and Out](http://journal.stuffwithstuff.com/2013/01/13/iteration-inside-and-out/)
