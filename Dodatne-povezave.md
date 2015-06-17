@@ -14,8 +14,15 @@
  * [Java design patterns](http://www.javaworld.com/blog/java-design-patterns)
  * [Design patterns, the big picture, Part 2: Gang-of-four classics revisited](http://www.javaworld.com/article/2078675/core-java/design-patterns--the-big-picture--part-2--gang-of-four-classics-revisited.html)
 
-* [log file formats](http://publib.boulder.ibm.com/tividd/td/ITWSA/ITWSA_info45/en_US/HTML/guide/c-logs.html)
-* [Iterators in Java](http://www.javaworld.com/article/2461744/java-language/java-language-iterating-over-collections-in-java-8.html)
-* [Iteration Inside and Out](http://journal.stuffwithstuff.com/2013/01/13/iteration-inside-and-out/)
-* [ULTIMATE SETS AND MAPS FOR JAVA](https://highlyscalable.wordpress.com/2011/12/29/ultimate-sets-and-maps-for-java-p1/)
-* [Crawlers list](https://udger.com/resources/ua-list/crawlers)
+* Iterators
+ * [Iterators in Java](http://www.javaworld.com/article/2461744/java-language/java-language-iterating-over-collections-in-java-8.html)
+ * [Iteration Inside and Out](http://journal.stuffwithstuff.com/2013/01/13/iteration-inside-and-out/)
+
+* Datastructures
+ * [ULTIMATE SETS AND MAPS FOR JAVA](https://highlyscalable.wordpress.com/2011/12/29/ultimate-sets-and-maps-for-java-p1/)
+
+* Crawlers
+ * [Crawlers list](https://udger.com/resources/ua-list/crawlers)
+
+* Log file formats
+ * [log file formats](http://publib.boulder.ibm.com/tividd/td/ITWSA/ITWSA_info45/en_US/HTML/guide/c-logs.html)
