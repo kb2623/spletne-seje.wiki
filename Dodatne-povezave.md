@@ -26,3 +26,13 @@
 
 * Log file formats
  * [log file formats](http://publib.boulder.ibm.com/tividd/td/ITWSA/ITWSA_info45/en_US/HTML/guide/c-logs.html)
+
+* Try-with-resources
+ * [The try-with-resources Statement](https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html)
+ * [AutoCloseable](https://docs.oracle.com/javase/8/docs/api/java/lang/AutoCloseable.html)
+ * [Closeable](https://docs.oracle.com/javase/8/docs/api/java/io/Closeable.html)
+
+* Lambda
+ * [Lambda Expressions](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
+ * [Lambda Quick Start](http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Lambda-QuickStart/index.html)
+ * [Introduction to Java 8 Lambda expressions](http://www.java8.org/introduction-to-java-8-lambda-expressions.html)
