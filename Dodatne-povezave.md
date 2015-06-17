@@ -10,3 +10,4 @@
 * [Iteration Inside and Out](http://journal.stuffwithstuff.com/2013/01/13/iteration-inside-and-out/)
 * [ULTIMATE SETS AND MAPS FOR JAVA](https://highlyscalable.wordpress.com/2011/12/29/ultimate-sets-and-maps-for-java-p1/)
 * [Crawlers list](https://udger.com/resources/ua-list/crawlers)
+* [Java Annotations tutorial](http://www.vogella.com/tutorials/JavaAnnotations/article.html)
