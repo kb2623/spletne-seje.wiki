@@ -1,8 +1,15 @@
-* [SOF Parse log](http://stackoverflow.com/questions/20349184/java-parse-log-file)
-* [Apache commbined Parser](http://www.java2s.com/Code/Java/Development-Class/ParseanApachelogfilewithRegularExpressions.htm)
-* [Apache commbined Parser](http://www.sghaida.com/parse-apache-access-log-using-java/)
-* [Good exsample](http://cferricks.blogspot.com/2009/09/java-parsing-apache-log-file.html)
-* [Good log parser](http://sujitpal.blogspot.com/2009/06/some-access-log-parsers.html)
+* Log file parsers 
+ * [SOF Parse log](http://stackoverflow.com/questions/20349184/java-parse-log-file)
+ * [Apache commbined Parser](http://www.java2s.com/Code/Java/Development-Class/ParseanApachelogfilewithRegularExpressions.htm)
+ * [Apache commbined Parser](http://www.sghaida.com/parse-apache-access-log-using-java/)
+ * [Good exsample](http://cferricks.blogspot.com/2009/09/java-parsing-apache-log-file.html)
+ * [Good log parser](http://sujitpal.blogspot.com/2009/06/some-access-log-parsers.html)
+
+* Java Annotations
+ * [Java Annotations tutorial](http://www.vogella.com/tutorials/JavaAnnotations/article.html)
+ * [Creating Your Own Java Annotations](https://keyholesoftware.com/2014/07/14/creating-java-annotations/)
+ * [Java Docs Annotations](http://docs.oracle.com/javase/tutorial/java/annotations/)
+
 * [log file formats](http://publib.boulder.ibm.com/tividd/td/ITWSA/ITWSA_info45/en_US/HTML/guide/c-logs.html)
 * [Iterators in Java](http://www.javaworld.com/article/2461744/java-language/java-language-iterating-over-collections-in-java-8.html)
 * [Java design patterns](http://www.javaworld.com/blog/java-design-patterns)
@@ -10,4 +17,3 @@
 * [Iteration Inside and Out](http://journal.stuffwithstuff.com/2013/01/13/iteration-inside-and-out/)
 * [ULTIMATE SETS AND MAPS FOR JAVA](https://highlyscalable.wordpress.com/2011/12/29/ultimate-sets-and-maps-for-java-p1/)
 * [Crawlers list](https://udger.com/resources/ua-list/crawlers)
-* [Java Annotations tutorial](http://www.vogella.com/tutorials/JavaAnnotations/article.html)
