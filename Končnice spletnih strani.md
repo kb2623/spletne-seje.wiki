@@ -1,10 +1,13 @@
-* Static
+Static
+
  * [dtd](http://en.wikipedia.org/wiki/Static_program_analysis), Document Type Definition (standard), MUST be public and free
  * [HTML](http://en.wikipedia.org/wiki/HTML) — (**.html, .htm**) — HyperText Markup Language
  * [XHTML](http://en.wikipedia.org/wiki/XHTML) — (**.xhtml, .xht**) — eXtensible HyperText Markup Language
  * [MHTML](http://en.wikipedia.org/wiki/MHTML) — (**.mht, .mhtml**) — Archived HTML, store all data on one web page (text, images, etc.) in one big file
  * [MAF](http://en.wikipedia.org/wiki/Mozilla_Archive_Format) — (**.maff**) — web archive based on ZIP
-* Dynamically generated
+
+Dynamically generated
+
  * [ASP](http://en.wikipedia.org/wiki/Active_Server_Pages) — (**.asp**) — Microsoft Active Server Page
  * [ASPX](http://en.wikipedia.org/wiki/ASP.NET) — (**.aspx**) — Microsoft Active Server Page. NET
  * [ADP](http://en.wikipedia.org/wiki/AOLserver) — AOLserver Dynamic Page
@@ -20,7 +23,9 @@
  * R — (**.r**) — Real Native Application File (short alternative)
  * RNX — (**.rnx**) — Real Native Application File (using experimental version 6 of RNA/Karbon Language)
  * [SSI](http://en.wikipedia.org/wiki/Server_Side_Includes) — (**.shtml, .stm**) — HTML with Server Side Includes (Apache)
-* Markup languages other web standards-based file formats
+
+Markup languages other web standards-based file formats
+
  * [Atom](http://en.wikipedia.org/wiki/Atom_(standard)) — (**.atom, .xml**) — Another syndication file format
  * [EML](http://en.wikipedia.org/wiki/Email#Filename_extensions) — (**.eml**) — File format used by several desktop email clients
  * [JSON-LD](http://en.wikipedia.org/wiki/JSON-LD) — (**.jsonld**) — A JSON-based Serialization for Linked Data

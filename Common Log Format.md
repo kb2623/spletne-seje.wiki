@@ -5,6 +5,7 @@ The Common Log Format, also known as the NCSA Common log format, is a standardiz
 `127.0.0.1 user-identifier frank [10/Oct/2000:13:55:36 -0700] "GET /apache_pb.gif HTTP/1.0" 200 2326`
 
 Definition of fields:
+
 * A "-" in a field indicates missing data.
 * `127.0.0.1` is the IP address of the client (remote host) which made the request to the server.
 * user-identifier is the [RFC1413](http://tools.ietf.org/html/rfc1413) identity of the client.
