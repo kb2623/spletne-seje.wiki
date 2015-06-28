@@ -16,7 +16,7 @@ Desing patterns
 
  * [Java design patterns](http://www.javaworld.com/blog/java-design-patterns)
  * [Design patterns, the big picture, Part 2: Gang-of-four classics revisited](http://www.javaworld.com/article/2078675/core-java/design-patterns--the-big-picture--part-2--gang-of-four-classics-revisited.html)
-* [sourcemaking](https://sourcemaking.com/)
+ * [sourcemaking](https://sourcemaking.com/)
 
 Iterators
 
