@@ -13,11 +13,15 @@ Piškotki:
 Podatkovne strukture
 >
 * [Radix Tree](Radix Tree)
-* [SQLJet API](SQLJet API)
+* [Hibernate](Hibernate)
 
 Parsanje vhodnih parametrov
 >
 * [Args4j](Args4j)
+
+Manipulacija bytecode
+>
+* [ASM](ASM)
 
 Načrtovalski vzorci
 >
