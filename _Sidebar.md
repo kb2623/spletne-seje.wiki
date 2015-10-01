@@ -27,6 +27,7 @@ Manipulacija bytecode
 >
 * [ASM](http://asm.ow2.org/)
 * [Javassist](http://jboss-javassist.github.io/javassist/)
+* [BCEL](http://commons.apache.org/proper/commons-bcel/)
 
 Načrtovalski vzorci
 >
