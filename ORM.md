@@ -6,5 +6,6 @@ However, many popular database products such as SQL database management systems 
 
 The heart of the problem is translating the logical representation of the objects into an atomized form that is capable of being stored in the database, while preserving the properties of the objects and their relationships so that they can be reloaded as objects when needed. If this storage and retrieval functionality is implemented, the objects are said to be persistent
 
-[Wiki](https://en.wikipedia.org/wiki/Object-relational_mapping)
-[Hibernate](http://hibernate.org/orm/)
+### Links:
+* [Wiki](https://en.wikipedia.org/wiki/Object-relational_mapping)
+* [Hibernate](http://hibernate.org/orm/)
