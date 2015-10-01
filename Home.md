@@ -2,8 +2,8 @@ Formati log datotek:
 >
 * NCSA
     * [Common Log Format](Common Log Format)
-    * [Custom Log Formats](Custom Log Formats)
     * [Combined Log Format](Combined Log Format)
+    * [Custom Log Formats](Custom Log Formats)
     * [Multiple Access Logs](Multiple Access Logs)
 * W3C
     * [Extended Log Format](Extended Log Format)
