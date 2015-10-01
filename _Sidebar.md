@@ -17,7 +17,7 @@ Piškotki:
 Podatkovne strukture
 >
 * [Radix Tree](Radix Tree)
-* [Hibernate](Hibernate)
+* [ORM](ORM)
 
 Parsanje vhodnih parametrov
 >
