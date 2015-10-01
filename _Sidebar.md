@@ -26,6 +26,7 @@ Parsanje vhodnih parametrov
 Manipulacija bytecode
 >
 * [ASM](http://asm.ow2.org/)
+* [Javassist](http://jboss-javassist.github.io/javassist/)
 
 Načrtovalski vzorci
 >
