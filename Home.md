@@ -1,11 +1,13 @@
 Formati log datotek:
 >
-* [Common Log Format](Common Log Format)
-* [Custom Log Formats](Custom Log Formats)
-* [Combined Log Format](Combined Log Format)
-* [Multiple Access Logs](Multiple Access Logs)
-* [Extended Log Format](Extended Log Format)
-* [IIS Log File Formats](IIS Log File Formats)
+* NCSA
+    * [Common Log Format](Common Log Format)
+    * [Custom Log Formats](Custom Log Formats)
+    * [Combined Log Format](Combined Log Format)
+    * [Multiple Access Logs](Multiple Access Logs)
+* W3C
+    * [Extended Log Format](Extended Log Format)
+    * [IIS Log File Formats](IIS Log File Formats)
 
 Piškotki:
 >
