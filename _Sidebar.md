@@ -25,7 +25,7 @@ Parsanje vhodnih parametrov
 
 Manipulacija bytecode
 >
-* [ASM](ASM)
+* [ASM](http://asm.ow2.org/)
 
 Načrtovalski vzorci
 >
