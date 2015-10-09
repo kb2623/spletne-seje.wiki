@@ -32,6 +32,7 @@ Manipulacija bytecode
 Načrtovalski vzorci
 >
 * [Interpreter](Interpreter)
+* [Object pool](Object pool)
 
 Dodatno
 >
