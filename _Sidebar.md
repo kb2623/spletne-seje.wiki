@@ -17,6 +17,7 @@ Piškotki:
 Podatkovne strukture
 >
 * [Radix Tree](Radix Tree)
+* [Skip list](Skip list)
 * [ORM](ORM)
 
 Parsanje vhodnih parametrov
