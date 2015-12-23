@@ -26,7 +26,7 @@ The characteristics of the request itself are logged by placing "%" directives i
 | `%{VARNAME}n` | The contents of note VARNAME from another module. |
 | `%{VARNAME}o` | The contents of VARNAME: header line(s) in the reply. |
 | `%p` | The canonical port of the server serving the request. |
-| `%{format}p` | The canonical port of the server serving the request, or the server's actual port, or the client's actual port. Valid formats are canonical, local, or remote. |
+| `%{format}p` | The canonical port of the server serving the request, or the server's actual port, or the client's actual port. Valid formats are `canonical`, `local`, or `remote`. |
 | `%P` | The process ID of the child that serviced the request. |
 | `%{format}P` | The process ID or thread ID of the child that serviced the request. Valid formats are pid, tid, and hextid. hextid requires APR 1.2.0 or higher. |
 | `%q` | The query string (prepended with a ? if a query string exists, otherwise an empty string). |
